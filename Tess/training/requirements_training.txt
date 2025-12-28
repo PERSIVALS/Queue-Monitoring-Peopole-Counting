@@ -1,0 +1,18 @@
+# Contoh file requirements tambahan untuk training
+# Install dengan: pip install -r requirements_training.txt
+
+# Core libraries (sudah ada dari main project)
+# ultralytics
+# opencv-python
+# numpy
+
+# Training utilities
+matplotlib>=3.5.0
+tensorboard>=2.10.0
+
+# Dataset utilities
+albumentations>=1.3.0
+tqdm>=4.65.0
+
+# Optional: untuk annotation
+# labelImg  # Uncomment jika ingin install via pip

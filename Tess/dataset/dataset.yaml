@@ -1,0 +1,14 @@
+# Dataset Configuration untuk YOLOv8 Training
+# File ini mendefinisikan struktur dataset dan kelas yang akan dideteksi
+
+# Path ke dataset (relatif dari root project atau absolute path)
+path: D:/KULIAH INFORMATIKA/Semester 5/Computer Vison/Tess/Tess/dataset
+train: images/train  # Path ke training images (relatif dari 'path')
+val: images/val      # Path ke validation images (relatif dari 'path')
+
+# Jumlah kelas
+nc: 1
+
+# Nama kelas (dalam project ini hanya deteksi 'person')
+names:
+  0: person

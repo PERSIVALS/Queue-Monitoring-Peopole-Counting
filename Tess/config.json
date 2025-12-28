@@ -1,0 +1,18 @@
+{
+    "video_source": 0,
+    "yolo_weights_path": "training/runs/person_detection12/weights/best.pt",
+    "confidence_threshold": 0.5,
+    
+    "line_crossing": {
+        "line_x": 300,
+        "side_in": "RIGHT"
+    },
+    
+    "queue_zone": {
+        "x_min": 150,
+        "y_min": 350,
+        "x_max": 560,
+        "y_max": 450,
+        "still_threshold_frames": 10
+    }
+}
